@@ -1,0 +1,22 @@
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+.imagen-logo{
+ float: left;
+  margin-right: 10px; /* para crear espacio entre el logo y el texto que le sigue */
+  height: 80px;
+  width: 80px;
+}
+.navbar-brand{
+display: flex; 
+  justify-content: space-between; /* Espacio entre la imagen y el menú */
+  align-items: center; /* para alinear los elementos verticalmente */
+  padding: 10px;
+}
+footer{
+margin-top: auto;   
+}
